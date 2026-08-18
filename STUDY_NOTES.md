@@ -446,3 +446,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `let-const-tdz`
 - **Note:** Default to `const`, use `let` only for reassignment, and avoid `var` to prevent function-scope leakage.
 
+### Block scope, TDZ & closures (module boundary notes)
+
+- **Date:** 2026-08-18
+- **Area:** `es6/scoping`
+- **Focus:** Applied module boundary notes review covering block scope, tdz & closures.
+
