@@ -458,3 +458,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied reflow & listener perf review covering private fields & method binding.
 
+### Promise.allSettled & event loop (UI/input edge cases)
+
+- **Date:** 2026-08-30
+- **Area:** `async/promises`
+- **Focus:** Applied UI/input edge cases review covering promise.allsettled & event loop.
+
