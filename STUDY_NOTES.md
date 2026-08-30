@@ -482,3 +482,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied reflow & listener perf review covering non-mutating map/filter/reduce.
 
+### Query caching & DocumentFragment (module boundary notes)
+
+- **Date:** 2026-08-30
+- **Area:** `dom/selectors`
+- **Focus:** Applied module boundary notes review covering query caching & documentfragment.
+
