@@ -470,3 +470,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied UI/input edge cases review covering non-mutating map/filter/reduce.
 
+### Guarded localStorage & URL hash state (nullish & equality guards)
+
+- **Date:** 2026-08-30
+- **Area:** `storage/web-api`
+- **Focus:** Applied nullish & equality guards review covering guarded localstorage & url hash state.
+
