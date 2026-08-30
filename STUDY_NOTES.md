@@ -488,3 +488,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied module boundary notes review covering query caching & documentfragment.
 
+### Promise.allSettled & event loop (quick reference)
+
+- **Date:** 2026-08-30
+- **Area:** `async/promises`
+- **Focus:** Applied quick reference review covering promise.allsettled & event loop.
+
