@@ -494,3 +494,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/promises`
 - **Focus:** Applied quick reference review covering promise.allsettled & event loop.
 
+### Block scope, TDZ & closures (quick reference)
+
+- **Date:** 2026-08-30
+- **Area:** `es6/scoping`
+- **Focus:** Applied quick reference review covering block scope, tdz & closures.
+
