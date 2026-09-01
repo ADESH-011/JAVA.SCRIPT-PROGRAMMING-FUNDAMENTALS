@@ -512,3 +512,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied modern syntax notes review covering private fields & method binding.
 
+### Guarded localStorage & URL hash state (reflow & listener perf)
+
+- **Date:** 2026-09-01
+- **Area:** `storage/web-api`
+- **Focus:** Applied reflow & listener perf review covering guarded localstorage & url hash state.
+
