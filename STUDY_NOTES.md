@@ -518,3 +518,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied reflow & listener perf review covering guarded localstorage & url hash state.
 
+### ARIA state & focus sync (UI/input edge cases)
+
+- **Date:** 2026-09-01
+- **Area:** `dom/a11y`
+- **Focus:** Applied UI/input edge cases review covering aria state & focus sync.
+
