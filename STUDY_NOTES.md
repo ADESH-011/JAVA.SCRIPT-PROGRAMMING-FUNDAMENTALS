@@ -530,3 +530,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied nullish & equality guards review covering query caching & documentfragment.
 
+### Private fields & method binding (cancellation & error path)
+
+- **Date:** 2026-09-01
+- **Area:** `es6/classes`
+- **Focus:** Applied cancellation & error path review covering private fields & method binding.
+
