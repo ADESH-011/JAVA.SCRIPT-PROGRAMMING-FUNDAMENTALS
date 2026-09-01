@@ -560,3 +560,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied UI/input edge cases review covering guarded localstorage & url hash state.
 
+### Safe textContent & DOM escaping (usage pattern notes)
+
+- **Date:** 2026-09-01
+- **Area:** `dom/xss`
+- **Focus:** Applied usage pattern notes review covering safe textcontent & dom escaping.
+
