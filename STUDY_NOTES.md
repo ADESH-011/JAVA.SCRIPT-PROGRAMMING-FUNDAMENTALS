@@ -536,3 +536,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied cancellation & error path review covering private fields & method binding.
 
+### Block scope, TDZ & closures (cancellation & error path)
+
+- **Date:** 2026-09-01
+- **Area:** `es6/scoping`
+- **Focus:** Applied cancellation & error path review covering block scope, tdz & closures.
+
