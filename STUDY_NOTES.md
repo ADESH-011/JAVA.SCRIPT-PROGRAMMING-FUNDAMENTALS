@@ -548,3 +548,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied UI/input edge cases review covering query caching & documentfragment.
 
+### Private fields & method binding (usage pattern notes)
+
+- **Date:** 2026-09-01
+- **Area:** `es6/classes`
+- **Focus:** Applied usage pattern notes review covering private fields & method binding.
+
