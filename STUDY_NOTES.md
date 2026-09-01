@@ -506,3 +506,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied revision checklist review covering query caching & documentfragment.
 
+### Private fields & method binding (modern syntax notes)
+
+- **Date:** 2026-09-01
+- **Area:** `es6/classes`
+- **Focus:** Applied modern syntax notes review covering private fields & method binding.
+
