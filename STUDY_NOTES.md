@@ -524,3 +524,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied UI/input edge cases review covering aria state & focus sync.
 
+### Query caching & DocumentFragment (nullish & equality guards)
+
+- **Date:** 2026-09-01
+- **Area:** `dom/selectors`
+- **Focus:** Applied nullish & equality guards review covering query caching & documentfragment.
+
