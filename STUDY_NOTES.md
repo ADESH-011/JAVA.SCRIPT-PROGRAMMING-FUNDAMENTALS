@@ -596,3 +596,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied UI/input edge cases review covering private fields & method binding.
 
+### Block scope, TDZ & closures (reflow & listener perf)
+
+- **Date:** 2026-09-12
+- **Area:** `es6/scoping`
+- **Focus:** Applied reflow & listener perf review covering block scope, tdz & closures.
+
