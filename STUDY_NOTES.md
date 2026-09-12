@@ -590,3 +590,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied UI/input edge cases review covering abortcontroller & res.ok checks.
 
+### Private fields & method binding (UI/input edge cases)
+
+- **Date:** 2026-09-12
+- **Area:** `es6/classes`
+- **Focus:** Applied UI/input edge cases review covering private fields & method binding.
+
