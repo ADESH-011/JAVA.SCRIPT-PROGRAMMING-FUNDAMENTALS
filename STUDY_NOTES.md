@@ -614,3 +614,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied reflow & listener perf review covering destructuring, spread & structuredclone.
 
+### Destructuring, spread & structuredClone (nullish & equality guards)
+
+- **Date:** 2026-09-12
+- **Area:** `es6/objects`
+- **Focus:** Applied nullish & equality guards review covering destructuring, spread & structuredclone.
+
