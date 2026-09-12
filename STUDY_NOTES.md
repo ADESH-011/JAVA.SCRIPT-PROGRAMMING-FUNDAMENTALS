@@ -566,3 +566,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied usage pattern notes review covering safe textcontent & dom escaping.
 
+### Destructuring, spread & structuredClone (JSDoc param notes)
+
+- **Date:** 2026-09-12
+- **Area:** `es6/objects`
+- **Focus:** Applied JSDoc param notes review covering destructuring, spread & structuredclone.
+
