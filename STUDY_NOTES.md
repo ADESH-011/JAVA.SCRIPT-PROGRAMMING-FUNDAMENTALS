@@ -584,3 +584,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied DevTools console checks review covering destructuring, spread & structuredclone.
 
+### AbortController & res.ok checks (UI/input edge cases)
+
+- **Date:** 2026-09-12
+- **Area:** `async/fetch`
+- **Focus:** Applied UI/input edge cases review covering abortcontroller & res.ok checks.
+
