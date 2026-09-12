@@ -602,3 +602,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/scoping`
 - **Focus:** Applied reflow & listener perf review covering block scope, tdz & closures.
 
+### Event delegation & keyboard guards (DevTools console checks)
+
+- **Date:** 2026-09-12
+- **Area:** `dom/events`
+- **Focus:** Applied DevTools console checks review covering event delegation & keyboard guards.
+
