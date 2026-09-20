@@ -644,3 +644,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/promises`
 - **Focus:** Applied cancellation & error path review covering promise.allsettled & event loop.
 
+### Promise.allSettled & event loop (module boundary notes)
+
+- **Date:** 2026-09-20
+- **Area:** `async/promises`
+- **Focus:** Applied module boundary notes review covering promise.allsettled & event loop.
+
