@@ -632,3 +632,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied usage pattern notes review covering pure-helper unit check patterns.
 
+### Query caching & DocumentFragment (modern syntax notes)
+
+- **Date:** 2026-09-20
+- **Area:** `dom/selectors`
+- **Focus:** Applied modern syntax notes review covering query caching & documentfragment.
+
