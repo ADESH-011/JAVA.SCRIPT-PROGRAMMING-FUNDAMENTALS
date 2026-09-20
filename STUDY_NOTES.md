@@ -638,3 +638,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied modern syntax notes review covering query caching & documentfragment.
 
+### Promise.allSettled & event loop (cancellation & error path)
+
+- **Date:** 2026-09-20
+- **Area:** `async/promises`
+- **Focus:** Applied cancellation & error path review covering promise.allsettled & event loop.
+
