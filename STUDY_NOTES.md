@@ -662,3 +662,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied DevTools console checks review covering safe textcontent & dom escaping.
 
+### Non-mutating map/filter/reduce (modern syntax notes)
+
+- **Date:** 2026-09-20
+- **Area:** `es6/arrays`
+- **Focus:** Applied modern syntax notes review covering non-mutating map/filter/reduce.
+
