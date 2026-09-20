@@ -668,3 +668,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied modern syntax notes review covering non-mutating map/filter/reduce.
 
+### Guarded localStorage & URL hash state (JSDoc param notes)
+
+- **Date:** 2026-09-20
+- **Area:** `storage/web-api`
+- **Focus:** Applied JSDoc param notes review covering guarded localstorage & url hash state.
+
