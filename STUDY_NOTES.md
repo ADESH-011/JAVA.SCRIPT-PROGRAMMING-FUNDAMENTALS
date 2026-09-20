@@ -656,3 +656,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied revision checklist review covering destructuring, spread & structuredclone.
 
+### Safe textContent & DOM escaping (DevTools console checks)
+
+- **Date:** 2026-09-20
+- **Area:** `dom/xss`
+- **Focus:** Applied DevTools console checks review covering safe textcontent & dom escaping.
+
