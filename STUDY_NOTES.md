@@ -674,3 +674,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied JSDoc param notes review covering guarded localstorage & url hash state.
 
+### AbortController & res.ok checks (quick reference)
+
+- **Date:** 2026-09-24
+- **Area:** `async/fetch`
+- **Focus:** Applied quick reference review covering abortcontroller & res.ok checks.
+
