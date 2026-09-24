@@ -686,3 +686,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied revision checklist review covering event delegation & keyboard guards.
 
+### ARIA state & focus sync (revision checklist)
+
+- **Date:** 2026-09-24
+- **Area:** `dom/a11y`
+- **Focus:** Applied revision checklist review covering aria state & focus sync.
+
