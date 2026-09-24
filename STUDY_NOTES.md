@@ -704,3 +704,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied nullish & equality guards review covering non-mutating map/filter/reduce.
 
+### Event delegation & keyboard guards (quick reference)
+
+- **Date:** 2026-09-24
+- **Area:** `dom/events`
+- **Focus:** Applied quick reference review covering event delegation & keyboard guards.
+
