@@ -698,3 +698,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied reflow & listener perf review covering pure-helper unit check patterns.
 
+### Non-mutating map/filter/reduce (nullish & equality guards)
+
+- **Date:** 2026-09-24
+- **Area:** `es6/arrays`
+- **Focus:** Applied nullish & equality guards review covering non-mutating map/filter/reduce.
+
