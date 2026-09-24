@@ -680,3 +680,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied quick reference review covering abortcontroller & res.ok checks.
 
+### Event delegation & keyboard guards (revision checklist)
+
+- **Date:** 2026-09-24
+- **Area:** `dom/events`
+- **Focus:** Applied revision checklist review covering event delegation & keyboard guards.
+
