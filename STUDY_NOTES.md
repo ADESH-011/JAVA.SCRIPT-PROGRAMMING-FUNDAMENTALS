@@ -20,3 +20,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-02-variable&datatypes-notes`
 - **Note:** Reviewed `CH-02-VARIABLE&DATATYPES` focusing on typeof edge cases and primitives and clean ES6+ conventions.
 
+## Deep cloning with structuredClone
+
+- **Date:** 2026-09-25
+- **Topic:** `structured-clone`
+- **Note:** Use `structuredClone(obj)` for plain nested data instead of `JSON.parse(JSON.stringify(obj))`.
+
