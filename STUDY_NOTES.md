@@ -14,3 +14,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-09-events-in-js-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-09-EVENTS-IN-JS` (event delegation and keyboard guards).
 
+## CH-02-VARIABLE&DATATYPES review: typeof edge cases and primitives
+
+- **Date:** 2026-09-25
+- **Topic:** `ch-02-variable&datatypes-notes`
+- **Note:** Reviewed `CH-02-VARIABLE&DATATYPES` focusing on typeof edge cases and primitives and clean ES6+ conventions.
+
