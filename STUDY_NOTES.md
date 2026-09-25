@@ -8,3 +8,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `closures-state`
 - **Note:** Return narrow getter/action interfaces from factory functions without exposing internal mutable variables.
 
+## CH-09-EVENTS-IN-JS modern JS idioms
+
+- **Date:** 2026-09-25
+- **Topic:** `ch-09-events-in-js-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-09-EVENTS-IN-JS` (event delegation and keyboard guards).
+
