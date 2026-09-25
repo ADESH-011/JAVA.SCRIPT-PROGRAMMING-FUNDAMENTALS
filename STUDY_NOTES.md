@@ -26,3 +26,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `structured-clone`
 - **Note:** Use `structuredClone(obj)` for plain nested data instead of `JSON.parse(JSON.stringify(obj))`.
 
+## Event delegation on dynamic lists
+
+- **Date:** 2026-09-25
+- **Topic:** `event-delegation`
+- **Note:** Attach one listener to a parent container and match via `e.target.closest(selector)` instead of per-item listeners.
+
