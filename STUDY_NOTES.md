@@ -44,3 +44,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `esm-modules`
 - **Note:** Export pure helpers separately from DOM-binding code so logic stays easy to unit test in Node.
 
+## Strict equality and coercion
+
+- **Date:** 2026-09-27
+- **Topic:** `strict-eq`
+- **Note:** Always compare with `===`/`!==` to avoid implicit type coercion surprises (`0 == ''`, `null == undefined`).
+
