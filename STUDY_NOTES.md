@@ -32,3 +32,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `event-delegation`
 - **Note:** Attach one listener to a parent container and match via `e.target.closest(selector)` instead of per-item listeners.
 
+## CH-05-ARRAY review: map/filter/reduce chaining
+
+- **Date:** 2026-09-27
+- **Topic:** `ch-05-array-notes`
+- **Note:** Reviewed `CH-05-ARRAY` focusing on map/filter/reduce chaining and clean ES6+ conventions.
+
