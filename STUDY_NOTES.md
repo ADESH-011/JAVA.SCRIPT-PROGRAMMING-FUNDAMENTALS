@@ -38,3 +38,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-05-array-notes`
 - **Note:** Reviewed `CH-05-ARRAY` focusing on map/filter/reduce chaining and clean ES6+ conventions.
 
+## Explicit ES module boundaries
+
+- **Date:** 2026-09-27
+- **Topic:** `esm-modules`
+- **Note:** Export pure helpers separately from DOM-binding code so logic stays easy to unit test in Node.
+
