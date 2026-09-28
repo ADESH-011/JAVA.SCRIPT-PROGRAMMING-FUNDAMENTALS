@@ -68,3 +68,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `node-check`
 - **Note:** Validate standalone `.js` scripts via `node --check` and write deterministic assertions for pure functions.
 
+## CH-04-LOOPS&STRING DevTools debugging notes
+
+- **Date:** 2026-09-28
+- **Topic:** `ch-04-loops&string-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-04-LOOPS&STRING`.
+
