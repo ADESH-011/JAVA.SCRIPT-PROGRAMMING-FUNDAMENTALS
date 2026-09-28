@@ -50,3 +50,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `strict-eq`
 - **Note:** Always compare with `===`/`!==` to avoid implicit type coercion surprises (`0 == ''`, `null == undefined`).
 
+## CH-11-CLASSES-OBJECTS DevTools debugging notes
+
+- **Date:** 2026-09-28
+- **Topic:** `ch-11-classes-objects-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-11-CLASSES-OBJECTS`.
+
