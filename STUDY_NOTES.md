@@ -62,3 +62,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `event-loop`
 - **Note:** Promise `.then`/`await` callbacks drain in the microtask queue before `setTimeout(..., 0)` macrotasks run.
 
+## Quick syntax checks with node --check
+
+- **Date:** 2026-09-28
+- **Topic:** `node-check`
+- **Note:** Validate standalone `.js` scripts via `node --check` and write deterministic assertions for pure functions.
+
