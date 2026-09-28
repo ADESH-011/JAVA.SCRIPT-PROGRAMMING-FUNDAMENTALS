@@ -74,3 +74,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-04-loops&string-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-04-LOOPS&STRING`.
 
+## CH-04-LOOPS&STRING modern JS idioms
+
+- **Date:** 2026-09-28
+- **Topic:** `ch-04-loops&string-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-04-LOOPS&STRING` (template literals and string scanning).
+
