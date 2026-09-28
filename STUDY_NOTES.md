@@ -56,3 +56,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-11-classes-objects-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-11-CLASSES-OBJECTS`.
 
+## Microtasks vs macrotasks ordering
+
+- **Date:** 2026-09-28
+- **Topic:** `event-loop`
+- **Note:** Promise `.then`/`await` callbacks drain in the microtask queue before `setTimeout(..., 0)` macrotasks run.
+
