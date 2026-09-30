@@ -80,3 +80,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-04-loops&string-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-04-LOOPS&STRING` (template literals and string scanning).
 
+## Nullish coalescing vs logical OR
+
+- **Date:** 2026-09-30
+- **Topic:** `nullish-coal`
+- **Note:** Use `??` when `0`, `false`, or `''` are legitimate values; reserve `||` for general falsy fallbacks.
+
