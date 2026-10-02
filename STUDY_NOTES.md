@@ -716,3 +716,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied usage pattern notes review covering abortcontroller & res.ok checks.
 
+### Block scope, TDZ & closures (UI/input edge cases)
+
+- **Date:** 2026-10-02
+- **Area:** `es6/scoping`
+- **Focus:** Applied UI/input edge cases review covering block scope, tdz & closures.
+
