@@ -722,3 +722,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/scoping`
 - **Focus:** Applied UI/input edge cases review covering block scope, tdz & closures.
 
+### Block scope, TDZ & closures (DevTools console checks)
+
+- **Date:** 2026-10-02
+- **Area:** `es6/scoping`
+- **Focus:** Applied DevTools console checks review covering block scope, tdz & closures.
+
