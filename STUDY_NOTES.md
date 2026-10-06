@@ -98,3 +98,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-08-(dom-part 2)-notes`
 - **Note:** Reviewed `CH-08-(DOM-PART 2)` focusing on creating nodes cleanly without reflow churn and clean ES6+ conventions.
 
+## Avoiding XSS with textContent
+
+- **Date:** 2026-10-06
+- **Topic:** `textcontent-xss`
+- **Note:** Insert untrusted user strings with `textContent` or `replaceChildren` rather than interpolating into `innerHTML`.
+
