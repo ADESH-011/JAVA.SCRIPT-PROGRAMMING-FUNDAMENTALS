@@ -104,3 +104,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `textcontent-xss`
 - **Note:** Insert untrusted user strings with `textContent` or `replaceChildren` rather than interpolating into `innerHTML`.
 
+## CH-08-(DOM-PART 2) modern JS idioms
+
+- **Date:** 2026-10-06
+- **Topic:** `ch-08-(dom-part 2)-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-08-(DOM-PART 2)` (creating nodes cleanly without reflow churn).
+
