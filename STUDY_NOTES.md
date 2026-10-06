@@ -740,3 +740,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied UI/input edge cases review covering destructuring, spread & structuredclone.
 
+### Safe textContent & DOM escaping (module boundary notes)
+
+- **Date:** 2026-10-06
+- **Area:** `dom/xss`
+- **Focus:** Applied module boundary notes review covering safe textcontent & dom escaping.
+
