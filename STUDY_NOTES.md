@@ -758,3 +758,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied revision checklist review covering pure-helper unit check patterns.
 
+### AbortController & res.ok checks (JSDoc param notes)
+
+- **Date:** 2026-10-06
+- **Area:** `async/fetch`
+- **Focus:** Applied JSDoc param notes review covering abortcontroller & res.ok checks.
+
