@@ -86,3 +86,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `nullish-coal`
 - **Note:** Use `??` when `0`, `false`, or `''` are legitimate values; reserve `||` for general falsy fallbacks.
 
+## CH-12-CALLBACKS-PROMISES&ASYNC modern JS idioms
+
+- **Date:** 2026-10-06
+- **Topic:** `ch-12-callbacks-promises&async-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-12-CALLBACKS-PROMISES&ASYNC` (async/await try/catch and parallel flows).
+
