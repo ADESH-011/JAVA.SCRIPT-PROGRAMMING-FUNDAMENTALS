@@ -92,3 +92,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-12-callbacks-promises&async-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-12-CALLBACKS-PROMISES&ASYNC` (async/await try/catch and parallel flows).
 
+## CH-08-(DOM-PART 2) review: creating nodes cleanly without reflow churn
+
+- **Date:** 2026-10-06
+- **Topic:** `ch-08-(dom-part 2)-notes`
+- **Note:** Reviewed `CH-08-(DOM-PART 2)` focusing on creating nodes cleanly without reflow churn and clean ES6+ conventions.
+
