@@ -752,3 +752,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied reflow & listener perf review covering aria state & focus sync.
 
+### Pure-helper unit check patterns (revision checklist)
+
+- **Date:** 2026-10-06
+- **Area:** `qa/testing`
+- **Focus:** Applied revision checklist review covering pure-helper unit check patterns.
+
