@@ -734,3 +734,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/promises`
 - **Focus:** Applied usage pattern notes review covering promise.allsettled & event loop.
 
+### Destructuring, spread & structuredClone (UI/input edge cases)
+
+- **Date:** 2026-10-06
+- **Area:** `es6/objects`
+- **Focus:** Applied UI/input edge cases review covering destructuring, spread & structuredclone.
+
