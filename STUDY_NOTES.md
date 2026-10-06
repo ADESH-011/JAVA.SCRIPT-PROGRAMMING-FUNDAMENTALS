@@ -764,3 +764,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied JSDoc param notes review covering abortcontroller & res.ok checks.
 
+### AbortController & res.ok checks (reflow & listener perf)
+
+- **Date:** 2026-10-06
+- **Area:** `async/fetch`
+- **Focus:** Applied reflow & listener perf review covering abortcontroller & res.ok checks.
+
