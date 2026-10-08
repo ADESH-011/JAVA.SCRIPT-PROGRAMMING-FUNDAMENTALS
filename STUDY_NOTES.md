@@ -776,3 +776,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied DevTools console checks review covering guarded localstorage & url hash state.
 
+### Event delegation & keyboard guards (usage pattern notes)
+
+- **Date:** 2026-10-08
+- **Area:** `dom/events`
+- **Focus:** Applied usage pattern notes review covering event delegation & keyboard guards.
+
