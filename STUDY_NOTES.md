@@ -788,3 +788,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied reflow & listener perf review covering query caching & documentfragment.
 
+### Private fields & method binding (revision checklist)
+
+- **Date:** 2026-10-08
+- **Area:** `es6/classes`
+- **Focus:** Applied revision checklist review covering private fields & method binding.
+
