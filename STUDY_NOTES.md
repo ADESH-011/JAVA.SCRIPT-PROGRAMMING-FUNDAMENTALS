@@ -782,3 +782,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied usage pattern notes review covering event delegation & keyboard guards.
 
+### Query caching & DocumentFragment (reflow & listener perf)
+
+- **Date:** 2026-10-08
+- **Area:** `dom/selectors`
+- **Focus:** Applied reflow & listener perf review covering query caching & documentfragment.
+
