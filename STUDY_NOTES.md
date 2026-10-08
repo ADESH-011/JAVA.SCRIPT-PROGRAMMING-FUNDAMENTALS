@@ -770,3 +770,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied reflow & listener perf review covering abortcontroller & res.ok checks.
 
+### Guarded localStorage & URL hash state (DevTools console checks)
+
+- **Date:** 2026-10-08
+- **Area:** `storage/web-api`
+- **Focus:** Applied DevTools console checks review covering guarded localstorage & url hash state.
+
