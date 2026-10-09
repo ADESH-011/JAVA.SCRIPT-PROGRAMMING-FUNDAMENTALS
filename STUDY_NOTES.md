@@ -800,3 +800,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied cancellation & error path review covering non-mutating map/filter/reduce.
 
+### Pure-helper unit check patterns (DevTools console checks)
+
+- **Date:** 2026-10-09
+- **Area:** `qa/testing`
+- **Focus:** Applied DevTools console checks review covering pure-helper unit check patterns.
+
