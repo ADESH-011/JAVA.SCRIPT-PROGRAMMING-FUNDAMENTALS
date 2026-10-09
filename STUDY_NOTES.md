@@ -824,3 +824,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied cancellation & error path review covering aria state & focus sync.
 
+### Safe textContent & DOM escaping (JSDoc param notes)
+
+- **Date:** 2026-10-09
+- **Area:** `dom/xss`
+- **Focus:** Applied JSDoc param notes review covering safe textcontent & dom escaping.
+
