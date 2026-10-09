@@ -818,3 +818,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied quick reference review covering pure-helper unit check patterns.
 
+### ARIA state & focus sync (cancellation & error path)
+
+- **Date:** 2026-10-09
+- **Area:** `dom/a11y`
+- **Focus:** Applied cancellation & error path review covering aria state & focus sync.
+
