@@ -794,3 +794,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied revision checklist review covering private fields & method binding.
 
+### Non-mutating map/filter/reduce (cancellation & error path)
+
+- **Date:** 2026-10-09
+- **Area:** `es6/arrays`
+- **Focus:** Applied cancellation & error path review covering non-mutating map/filter/reduce.
+
