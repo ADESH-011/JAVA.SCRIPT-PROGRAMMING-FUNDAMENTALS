@@ -806,3 +806,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied DevTools console checks review covering pure-helper unit check patterns.
 
+### AbortController & res.ok checks (revision checklist)
+
+- **Date:** 2026-10-09
+- **Area:** `async/fetch`
+- **Focus:** Applied revision checklist review covering abortcontroller & res.ok checks.
+
