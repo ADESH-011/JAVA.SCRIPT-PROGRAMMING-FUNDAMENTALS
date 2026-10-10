@@ -836,3 +836,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied usage pattern notes review covering destructuring, spread & structuredclone.
 
+### Safe textContent & DOM escaping (nullish & equality guards)
+
+- **Date:** 2026-10-10
+- **Area:** `dom/xss`
+- **Focus:** Applied nullish & equality guards review covering safe textcontent & dom escaping.
+
