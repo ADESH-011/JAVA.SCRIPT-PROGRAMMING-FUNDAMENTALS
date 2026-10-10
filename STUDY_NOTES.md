@@ -866,3 +866,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied usage pattern notes review covering non-mutating map/filter/reduce.
 
+### Guarded localStorage & URL hash state (module boundary notes)
+
+- **Date:** 2026-10-10
+- **Area:** `storage/web-api`
+- **Focus:** Applied module boundary notes review covering guarded localstorage & url hash state.
+
