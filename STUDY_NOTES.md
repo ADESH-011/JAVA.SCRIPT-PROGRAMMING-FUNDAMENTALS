@@ -842,3 +842,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied nullish & equality guards review covering safe textcontent & dom escaping.
 
+### ARIA state & focus sync (modern syntax notes)
+
+- **Date:** 2026-10-10
+- **Area:** `dom/a11y`
+- **Focus:** Applied modern syntax notes review covering aria state & focus sync.
+
