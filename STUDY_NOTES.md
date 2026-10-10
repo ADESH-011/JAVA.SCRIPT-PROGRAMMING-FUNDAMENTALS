@@ -848,3 +848,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied modern syntax notes review covering aria state & focus sync.
 
+### Safe textContent & DOM escaping (reflow & listener perf)
+
+- **Date:** 2026-10-10
+- **Area:** `dom/xss`
+- **Focus:** Applied reflow & listener perf review covering safe textcontent & dom escaping.
+
