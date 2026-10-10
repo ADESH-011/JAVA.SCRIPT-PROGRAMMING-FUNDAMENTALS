@@ -854,3 +854,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied reflow & listener perf review covering safe textcontent & dom escaping.
 
+### Pure-helper unit check patterns (modern syntax notes)
+
+- **Date:** 2026-10-10
+- **Area:** `qa/testing`
+- **Focus:** Applied modern syntax notes review covering pure-helper unit check patterns.
+
