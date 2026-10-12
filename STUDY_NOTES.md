@@ -110,3 +110,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-08-(dom-part 2)-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-08-(DOM-PART 2)` (creating nodes cleanly without reflow churn).
 
+## Non-mutating array transforms
+
+- **Date:** 2026-10-12
+- **Topic:** `immutable-sort`
+- **Note:** Use `toSorted`/`slice().sort()` and `map`/`filter` so original UI state arrays aren't mutated in place.
+
