@@ -116,3 +116,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `immutable-sort`
 - **Note:** Use `toSorted`/`slice().sort()` and `map`/`filter` so original UI state arrays aren't mutated in place.
 
+## CH-02-VARIABLE&DATATYPES edge-case checklist
+
+- **Date:** 2026-10-16
+- **Topic:** `ch-02-variable&datatypes-checks`
+- **Note:** Recorded edge cases for `CH-02-VARIABLE&DATATYPES`: null elements, empty inputs, and rejected promises.
+
