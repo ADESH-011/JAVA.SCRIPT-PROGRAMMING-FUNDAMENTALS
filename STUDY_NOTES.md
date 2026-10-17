@@ -134,3 +134,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-06-functions-checks`
 - **Note:** Recorded edge cases for `CH-06-FUNCTIONS`: null elements, empty inputs, and rejected promises.
 
+## CH-13-FETCH-API review: AbortController, res.ok, and error states
+
+- **Date:** 2026-10-17
+- **Topic:** `ch-13-fetch-api-notes`
+- **Note:** Reviewed `CH-13-FETCH-API` focusing on AbortController, res.ok, and error states and clean ES6+ conventions.
+
