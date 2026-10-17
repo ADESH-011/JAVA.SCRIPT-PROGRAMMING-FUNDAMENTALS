@@ -128,3 +128,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `json-storage`
 - **Note:** Wrap `JSON.parse(localStorage.getItem(k))` in `try/catch` and handle quota or private-mode exceptions.
 
+## CH-06-FUNCTIONS edge-case checklist
+
+- **Date:** 2026-10-17
+- **Topic:** `ch-06-functions-checks`
+- **Note:** Recorded edge cases for `CH-06-FUNCTIONS`: null elements, empty inputs, and rejected promises.
+
