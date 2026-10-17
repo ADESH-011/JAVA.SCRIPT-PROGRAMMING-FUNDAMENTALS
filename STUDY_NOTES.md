@@ -122,3 +122,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-02-variable&datatypes-checks`
 - **Note:** Recorded edge cases for `CH-02-VARIABLE&DATATYPES`: null elements, empty inputs, and rejected promises.
 
+## Guarding localStorage JSON parsing
+
+- **Date:** 2026-10-17
+- **Topic:** `json-storage`
+- **Note:** Wrap `JSON.parse(localStorage.getItem(k))` in `try/catch` and handle quota or private-mode exceptions.
+
