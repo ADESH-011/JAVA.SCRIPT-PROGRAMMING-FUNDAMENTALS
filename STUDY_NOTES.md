@@ -146,3 +146,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-13-fetch-api-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-13-FETCH-API` (AbortController, res.ok, and error states).
 
+## CH-08-(DOM-PART 2) DevTools debugging notes
+
+- **Date:** 2026-10-24
+- **Topic:** `ch-08-(dom-part 2)-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-08-(DOM-PART 2)`.
+
