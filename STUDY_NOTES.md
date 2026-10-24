@@ -140,3 +140,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-13-fetch-api-notes`
 - **Note:** Reviewed `CH-13-FETCH-API` focusing on AbortController, res.ok, and error states and clean ES6+ conventions.
 
+## CH-13-FETCH-API modern JS idioms
+
+- **Date:** 2026-10-24
+- **Topic:** `ch-13-fetch-api-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-13-FETCH-API` (AbortController, res.ok, and error states).
+
