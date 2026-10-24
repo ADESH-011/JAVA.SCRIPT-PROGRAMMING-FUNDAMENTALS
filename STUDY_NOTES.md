@@ -152,3 +152,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-08-(dom-part 2)-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-08-(DOM-PART 2)`.
 
+## CH-12-CALLBACKS-PROMISES&ASYNC edge-case checklist
+
+- **Date:** 2026-10-24
+- **Topic:** `ch-12-callbacks-promises&async-checks`
+- **Note:** Recorded edge cases for `CH-12-CALLBACKS-PROMISES&ASYNC`: null elements, empty inputs, and rejected promises.
+
