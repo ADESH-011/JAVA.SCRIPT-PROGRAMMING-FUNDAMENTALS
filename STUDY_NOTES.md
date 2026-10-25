@@ -878,3 +878,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied revision checklist review covering guarded localstorage & url hash state.
 
+### ARIA state & focus sync (DevTools console checks)
+
+- **Date:** 2026-10-25
+- **Area:** `dom/a11y`
+- **Focus:** Applied DevTools console checks review covering aria state & focus sync.
+
