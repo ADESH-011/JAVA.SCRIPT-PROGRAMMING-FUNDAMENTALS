@@ -890,3 +890,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied quick reference review covering safe textcontent & dom escaping.
 
+### Event delegation & keyboard guards (modern syntax notes)
+
+- **Date:** 2026-10-25
+- **Area:** `dom/events`
+- **Focus:** Applied modern syntax notes review covering event delegation & keyboard guards.
+
