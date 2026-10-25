@@ -872,3 +872,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied module boundary notes review covering guarded localstorage & url hash state.
 
+### Guarded localStorage & URL hash state (revision checklist)
+
+- **Date:** 2026-10-25
+- **Area:** `storage/web-api`
+- **Focus:** Applied revision checklist review covering guarded localstorage & url hash state.
+
