@@ -926,3 +926,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied cancellation & error path review covering event delegation & keyboard guards.
 
+### Event delegation & keyboard guards (reflow & listener perf)
+
+- **Date:** 2026-10-26
+- **Area:** `dom/events`
+- **Focus:** Applied reflow & listener perf review covering event delegation & keyboard guards.
+
