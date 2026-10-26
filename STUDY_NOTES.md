@@ -896,3 +896,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied modern syntax notes review covering event delegation & keyboard guards.
 
+### Promise.allSettled & event loop (revision checklist)
+
+- **Date:** 2026-10-26
+- **Area:** `async/promises`
+- **Focus:** Applied revision checklist review covering promise.allsettled & event loop.
+
