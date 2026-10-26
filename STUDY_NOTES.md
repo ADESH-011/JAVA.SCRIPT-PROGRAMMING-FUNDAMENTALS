@@ -908,3 +908,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied revision checklist review covering safe textcontent & dom escaping.
 
+### Promise.allSettled & event loop (JSDoc param notes)
+
+- **Date:** 2026-10-26
+- **Area:** `async/promises`
+- **Focus:** Applied JSDoc param notes review covering promise.allsettled & event loop.
+
