@@ -920,3 +920,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/scoping`
 - **Focus:** Applied revision checklist review covering block scope, tdz & closures.
 
+### Event delegation & keyboard guards (cancellation & error path)
+
+- **Date:** 2026-10-26
+- **Area:** `dom/events`
+- **Focus:** Applied cancellation & error path review covering event delegation & keyboard guards.
+
