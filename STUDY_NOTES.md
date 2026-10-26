@@ -932,3 +932,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied reflow & listener perf review covering event delegation & keyboard guards.
 
+### Guarded localStorage & URL hash state (cancellation & error path)
+
+- **Date:** 2026-10-26
+- **Area:** `storage/web-api`
+- **Focus:** Applied cancellation & error path review covering guarded localstorage & url hash state.
+
