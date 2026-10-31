@@ -938,3 +938,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied cancellation & error path review covering guarded localstorage & url hash state.
 
+### Non-mutating map/filter/reduce (JSDoc param notes)
+
+- **Date:** 2026-10-31
+- **Area:** `es6/arrays`
+- **Focus:** Applied JSDoc param notes review covering non-mutating map/filter/reduce.
+
