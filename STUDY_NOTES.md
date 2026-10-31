@@ -950,3 +950,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied cancellation & error path review covering pure-helper unit check patterns.
 
+### AbortController & res.ok checks (modern syntax notes)
+
+- **Date:** 2026-10-31
+- **Area:** `async/fetch`
+- **Focus:** Applied modern syntax notes review covering abortcontroller & res.ok checks.
+
