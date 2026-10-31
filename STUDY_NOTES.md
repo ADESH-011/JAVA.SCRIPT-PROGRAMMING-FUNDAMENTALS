@@ -944,3 +944,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied JSDoc param notes review covering non-mutating map/filter/reduce.
 
+### Pure-helper unit check patterns (cancellation & error path)
+
+- **Date:** 2026-10-31
+- **Area:** `qa/testing`
+- **Focus:** Applied cancellation & error path review covering pure-helper unit check patterns.
+
