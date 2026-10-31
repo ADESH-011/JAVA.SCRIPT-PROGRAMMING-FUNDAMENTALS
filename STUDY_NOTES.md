@@ -956,3 +956,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied modern syntax notes review covering abortcontroller & res.ok checks.
 
+### Destructuring, spread & structuredClone (modern syntax notes)
+
+- **Date:** 2026-10-31
+- **Area:** `es6/objects`
+- **Focus:** Applied modern syntax notes review covering destructuring, spread & structuredclone.
+
