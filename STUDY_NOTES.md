@@ -176,3 +176,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-09-events-in-js-notes`
 - **Note:** Reviewed `CH-09-EVENTS-IN-JS` focusing on event delegation and keyboard guards and clean ES6+ conventions.
 
+## CH-04-LOOPS&STRING edge-case checklist
+
+- **Date:** 2026-11-01
+- **Topic:** `ch-04-loops&string-checks`
+- **Note:** Recorded edge cases for `CH-04-LOOPS&STRING`: null elements, empty inputs, and rejected promises.
+
