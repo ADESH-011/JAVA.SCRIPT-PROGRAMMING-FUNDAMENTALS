@@ -974,3 +974,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied JSDoc param notes review covering private fields & method binding.
 
+### Non-mutating map/filter/reduce (module boundary notes)
+
+- **Date:** 2026-11-01
+- **Area:** `es6/arrays`
+- **Focus:** Applied module boundary notes review covering non-mutating map/filter/reduce.
+
