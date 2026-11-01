@@ -962,3 +962,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied modern syntax notes review covering destructuring, spread & structuredclone.
 
+### Query caching & DocumentFragment (cancellation & error path)
+
+- **Date:** 2026-11-01
+- **Area:** `dom/selectors`
+- **Focus:** Applied cancellation & error path review covering query caching & documentfragment.
+
