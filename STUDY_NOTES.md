@@ -164,3 +164,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-08-(dom-part 2)-checks`
 - **Note:** Recorded edge cases for `CH-08-(DOM-PART 2)`: null elements, empty inputs, and rejected promises.
 
+## Batching DOM inserts with DocumentFragment
+
+- **Date:** 2026-11-01
+- **Topic:** `fragment-batch`
+- **Note:** Append generated rows into a `DocumentFragment` before attaching once to minimize layout reflows.
+
