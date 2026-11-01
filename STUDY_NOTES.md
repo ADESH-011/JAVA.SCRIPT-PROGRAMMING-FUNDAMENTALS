@@ -170,3 +170,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `fragment-batch`
 - **Note:** Append generated rows into a `DocumentFragment` before attaching once to minimize layout reflows.
 
+## CH-09-EVENTS-IN-JS review: event delegation and keyboard guards
+
+- **Date:** 2026-11-01
+- **Topic:** `ch-09-events-in-js-notes`
+- **Note:** Reviewed `CH-09-EVENTS-IN-JS` focusing on event delegation and keyboard guards and clean ES6+ conventions.
+
