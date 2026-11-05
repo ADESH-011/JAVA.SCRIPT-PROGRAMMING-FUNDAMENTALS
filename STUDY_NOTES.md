@@ -980,3 +980,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied module boundary notes review covering non-mutating map/filter/reduce.
 
+### Safe textContent & DOM escaping (cancellation & error path)
+
+- **Date:** 2026-11-05
+- **Area:** `dom/xss`
+- **Focus:** Applied cancellation & error path review covering safe textcontent & dom escaping.
+
