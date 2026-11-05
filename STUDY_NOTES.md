@@ -182,3 +182,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-04-loops&string-checks`
 - **Note:** Recorded edge cases for `CH-04-LOOPS&STRING`: null elements, empty inputs, and rejected promises.
 
+## CH-10-PROJECT-1 modern JS idioms
+
+- **Date:** 2026-11-05
+- **Topic:** `ch-10-project-1-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-10-PROJECT-1` (state resets and edge-case UI clicks).
+
