@@ -1004,3 +1004,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied DevTools console checks review covering query caching & documentfragment.
 
+### Destructuring, spread & structuredClone (cancellation & error path)
+
+- **Date:** 2026-11-09
+- **Area:** `es6/objects`
+- **Focus:** Applied cancellation & error path review covering destructuring, spread & structuredclone.
+
