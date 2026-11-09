@@ -998,3 +998,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied quick reference review covering guarded localstorage & url hash state.
 
+### Query caching & DocumentFragment (DevTools console checks)
+
+- **Date:** 2026-11-09
+- **Area:** `dom/selectors`
+- **Focus:** Applied DevTools console checks review covering query caching & documentfragment.
+
