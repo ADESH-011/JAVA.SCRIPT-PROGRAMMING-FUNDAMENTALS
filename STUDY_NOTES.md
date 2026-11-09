@@ -986,3 +986,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied cancellation & error path review covering safe textcontent & dom escaping.
 
+### Private fields & method binding (quick reference)
+
+- **Date:** 2026-11-09
+- **Area:** `es6/classes`
+- **Focus:** Applied quick reference review covering private fields & method binding.
+
