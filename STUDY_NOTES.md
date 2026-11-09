@@ -992,3 +992,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied quick reference review covering private fields & method binding.
 
+### Guarded localStorage & URL hash state (quick reference)
+
+- **Date:** 2026-11-09
+- **Area:** `storage/web-api`
+- **Focus:** Applied quick reference review covering guarded localstorage & url hash state.
+
