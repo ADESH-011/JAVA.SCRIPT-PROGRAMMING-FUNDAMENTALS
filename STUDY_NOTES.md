@@ -1010,3 +1010,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/objects`
 - **Focus:** Applied cancellation & error path review covering destructuring, spread & structuredclone.
 
+### Non-mutating map/filter/reduce (revision checklist)
+
+- **Date:** 2026-11-09
+- **Area:** `es6/arrays`
+- **Focus:** Applied revision checklist review covering non-mutating map/filter/reduce.
+
