@@ -1016,3 +1016,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied revision checklist review covering non-mutating map/filter/reduce.
 
+### Query caching & DocumentFragment (usage pattern notes)
+
+- **Date:** 2026-11-13
+- **Area:** `dom/selectors`
+- **Focus:** Applied usage pattern notes review covering query caching & documentfragment.
+
