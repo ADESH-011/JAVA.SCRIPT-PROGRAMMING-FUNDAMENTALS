@@ -188,3 +188,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-10-project-1-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-10-PROJECT-1` (state resets and edge-case UI clicks).
 
+## Using reduce without obscure nesting
+
+- **Date:** 2026-11-13
+- **Topic:** `reduce-clarity`
+- **Note:** Provide an explicit initial accumulator to `reduce`, and prefer `for..of` when building multi-field objects.
+
