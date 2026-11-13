@@ -1040,3 +1040,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/promises`
 - **Focus:** Applied reflow & listener perf review covering promise.allsettled & event loop.
 
+### Private fields & method binding (nullish & equality guards)
+
+- **Date:** 2026-11-13
+- **Area:** `es6/classes`
+- **Focus:** Applied nullish & equality guards review covering private fields & method binding.
+
