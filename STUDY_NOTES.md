@@ -1028,3 +1028,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied quick reference review covering aria state & focus sync.
 
+### Event delegation & keyboard guards (UI/input edge cases)
+
+- **Date:** 2026-11-13
+- **Area:** `dom/events`
+- **Focus:** Applied UI/input edge cases review covering event delegation & keyboard guards.
+
