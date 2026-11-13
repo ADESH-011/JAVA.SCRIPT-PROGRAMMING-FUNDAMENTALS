@@ -1022,3 +1022,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/selectors`
 - **Focus:** Applied usage pattern notes review covering query caching & documentfragment.
 
+### ARIA state & focus sync (quick reference)
+
+- **Date:** 2026-11-13
+- **Area:** `dom/a11y`
+- **Focus:** Applied quick reference review covering aria state & focus sync.
+
