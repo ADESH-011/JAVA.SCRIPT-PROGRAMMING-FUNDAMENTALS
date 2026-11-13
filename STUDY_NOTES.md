@@ -1046,3 +1046,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied nullish & equality guards review covering private fields & method binding.
 
+### Event delegation & keyboard guards (module boundary notes)
+
+- **Date:** 2026-11-13
+- **Area:** `dom/events`
+- **Focus:** Applied module boundary notes review covering event delegation & keyboard guards.
+
