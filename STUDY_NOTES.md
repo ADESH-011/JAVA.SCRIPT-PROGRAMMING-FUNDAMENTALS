@@ -1052,3 +1052,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied module boundary notes review covering event delegation & keyboard guards.
 
+### AbortController & res.ok checks (module boundary notes)
+
+- **Date:** 2026-11-13
+- **Area:** `async/fetch`
+- **Focus:** Applied module boundary notes review covering abortcontroller & res.ok checks.
+
