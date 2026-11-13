@@ -1034,3 +1034,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied UI/input edge cases review covering event delegation & keyboard guards.
 
+### Promise.allSettled & event loop (reflow & listener perf)
+
+- **Date:** 2026-11-13
+- **Area:** `async/promises`
+- **Focus:** Applied reflow & listener perf review covering promise.allsettled & event loop.
+
