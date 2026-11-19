@@ -1058,3 +1058,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied module boundary notes review covering abortcontroller & res.ok checks.
 
+### Pure-helper unit check patterns (nullish & equality guards)
+
+- **Date:** 2026-11-19
+- **Area:** `qa/testing`
+- **Focus:** Applied nullish & equality guards review covering pure-helper unit check patterns.
+
