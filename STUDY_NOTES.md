@@ -1076,3 +1076,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied module boundary notes review covering aria state & focus sync.
 
+### Guarded localStorage & URL hash state (modern syntax notes)
+
+- **Date:** 2026-11-19
+- **Area:** `storage/web-api`
+- **Focus:** Applied modern syntax notes review covering guarded localstorage & url hash state.
+
