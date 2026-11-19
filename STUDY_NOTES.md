@@ -1064,3 +1064,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied nullish & equality guards review covering pure-helper unit check patterns.
 
+### Block scope, TDZ & closures (nullish & equality guards)
+
+- **Date:** 2026-11-19
+- **Area:** `es6/scoping`
+- **Focus:** Applied nullish & equality guards review covering block scope, tdz & closures.
+
