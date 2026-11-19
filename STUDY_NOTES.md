@@ -1070,3 +1070,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/scoping`
 - **Focus:** Applied nullish & equality guards review covering block scope, tdz & closures.
 
+### ARIA state & focus sync (module boundary notes)
+
+- **Date:** 2026-11-19
+- **Area:** `dom/a11y`
+- **Focus:** Applied module boundary notes review covering aria state & focus sync.
+
