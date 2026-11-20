@@ -194,3 +194,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `reduce-clarity`
 - **Note:** Provide an explicit initial accumulator to `reduce`, and prefer `for..of` when building multi-field objects.
 
+## CH-09-EVENTS-IN-JS edge-case checklist
+
+- **Date:** 2026-11-20
+- **Topic:** `ch-09-events-in-js-checks`
+- **Note:** Recorded edge cases for `CH-09-EVENTS-IN-JS`: null elements, empty inputs, and rejected promises.
+
