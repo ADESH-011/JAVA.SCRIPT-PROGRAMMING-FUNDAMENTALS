@@ -200,3 +200,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-09-events-in-js-checks`
 - **Note:** Recorded edge cases for `CH-09-EVENTS-IN-JS`: null elements, empty inputs, and rejected promises.
 
+## CH-02-VARIABLE&DATATYPES DevTools debugging notes
+
+- **Date:** 2026-11-22
+- **Topic:** `ch-02-variable&datatypes-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-02-VARIABLE&DATATYPES`.
+
