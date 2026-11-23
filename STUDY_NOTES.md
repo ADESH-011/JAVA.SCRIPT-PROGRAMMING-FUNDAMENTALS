@@ -1094,3 +1094,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied module boundary notes review covering pure-helper unit check patterns.
 
+### Promise.allSettled & event loop (modern syntax notes)
+
+- **Date:** 2026-11-23
+- **Area:** `async/promises`
+- **Focus:** Applied modern syntax notes review covering promise.allsettled & event loop.
+
