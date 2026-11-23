@@ -1082,3 +1082,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied modern syntax notes review covering guarded localstorage & url hash state.
 
+### Destructuring, spread & structuredClone (module boundary notes)
+
+- **Date:** 2026-11-23
+- **Area:** `es6/objects`
+- **Focus:** Applied module boundary notes review covering destructuring, spread & structuredclone.
+
