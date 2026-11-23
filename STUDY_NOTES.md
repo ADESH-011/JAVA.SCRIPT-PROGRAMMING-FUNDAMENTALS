@@ -1100,3 +1100,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/promises`
 - **Focus:** Applied modern syntax notes review covering promise.allsettled & event loop.
 
+### Private fields & method binding (module boundary notes)
+
+- **Date:** 2026-11-23
+- **Area:** `es6/classes`
+- **Focus:** Applied module boundary notes review covering private fields & method binding.
+
