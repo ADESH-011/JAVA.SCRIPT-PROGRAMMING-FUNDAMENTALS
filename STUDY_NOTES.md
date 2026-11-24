@@ -212,3 +212,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `destructure`
 - **Note:** Extract named fields with defaults (`const { limit = 10, page = 1 } = opts`) for readable option APIs.
 
+## CH-01-INTRO-JS modern JS idioms
+
+- **Date:** 2026-11-24
+- **Topic:** `ch-01-intro-js-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-01-INTRO-JS` (script loading order and console checks).
+
