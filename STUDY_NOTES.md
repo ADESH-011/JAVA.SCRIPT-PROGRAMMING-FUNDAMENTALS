@@ -206,3 +206,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-02-variable&datatypes-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-02-VARIABLE&DATATYPES`.
 
+## Object destructuring with defaults
+
+- **Date:** 2026-11-24
+- **Topic:** `destructure`
+- **Note:** Extract named fields with defaults (`const { limit = 10, page = 1 } = opts`) for readable option APIs.
+
