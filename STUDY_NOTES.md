@@ -224,3 +224,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-05-array-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-05-ARRAY`.
 
+## Concise searches with find, some, every
+
+- **Date:** 2026-11-24
+- **Topic:** `flatmap-find`
+- **Note:** Use `find` instead of `filter(...)[0]` and `some`/`every` for early-exit boolean checks.
+
