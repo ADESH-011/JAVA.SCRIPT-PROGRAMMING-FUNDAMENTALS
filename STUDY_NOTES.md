@@ -218,3 +218,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-01-intro-js-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-01-INTRO-JS` (script loading order and console checks).
 
+## CH-05-ARRAY DevTools debugging notes
+
+- **Date:** 2026-11-24
+- **Topic:** `ch-05-array-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-05-ARRAY`.
+
