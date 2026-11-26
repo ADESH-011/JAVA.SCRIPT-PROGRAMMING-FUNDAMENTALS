@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 07: DOM Manipulation Part 1</title>
+    <link rel="stylesheet" href="sytle.css">
+</head>
+<body>
+    <header id="page-header">
+        <h1 id="main-heading">DOM Manipulation — Part 1</h1>
+        <p class="subtitle">Inspecting Nodes, Selectors &amp; Tree Traversal</p>
+    </header>
+    <main id="content-root">
+        <section class="card">
+            <h2>Selector Playground</h2>
+            <p class="text">First paragraph for class selection.</p>
+            <p class="text">Second paragraph for querySelectorAll demonstration.</p>
+            <ul id="node-list">
+                <li data-role="parent">Document Root</li>
+                <li data-role="child">Element Node</li>
+                <li data-role="leaf">Text Node</li>
+            </ul>
+        </section>
+    </main>
+    <script src="dom.js"></script>
+</body>
+</html>

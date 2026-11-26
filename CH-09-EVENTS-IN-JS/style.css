@@ -1,0 +1,29 @@
+/* Chapter 09 Events Styles */
+body {
+    font-family: system-ui, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 2rem;
+    transition: background 0.2s, color 0.2s;
+}
+body.light-mode {
+    background: #f8fafc;
+    color: #0f172a;
+}
+.box {
+    border: 2px solid #38bdf8;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+}
+.box.inner {
+    border-color: #a855f7;
+}
+button {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    border: none;
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+}

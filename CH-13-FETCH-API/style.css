@@ -1,0 +1,29 @@
+/* Chapter 13 Fetch API Styles */
+body {
+    font-family: system-ui, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 2rem;
+}
+.api-panel {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background: #1e293b;
+    border-radius: 10px;
+}
+pre {
+    background: #020617;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+button {
+    padding: 0.6rem 1.1rem;
+    border-radius: 6px;
+    border: none;
+    background: #10b981;
+    color: #022c22;
+    font-weight: 700;
+    cursor: pointer;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "javascript-programming-fundamentals",
+  "version": "1.0.0",
+  "description": "Chapter-by-chapter JavaScript curriculum, interactive labs, and verified test suites",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/syntax-check-all.mjs"
+  },
+  "author": "Tanmay (Adesh Srivastava)",
+  "license": "MIT"
+}

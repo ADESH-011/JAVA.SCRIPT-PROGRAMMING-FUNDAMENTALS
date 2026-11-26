@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 09: Events in JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Chapter 09: JavaScript Events Playground</h1>
+        <button id="theme-toggle" type="button">Toggle Dark/Light Theme</button>
+        <div id="outer-box" class="box">
+            Outer Box (Parent)
+            <div id="inner-box" class="box inner">Inner Button Container <button id="click-btn">Click Me</button></div>
+        </div>
+        <ul id="delegated-list">
+            <li><button data-action="greet">Greet</button></li>
+            <li><button data-action="count">Increment</button></li>
+        </ul>
+        <p id="status-log">Ready.</p>
+    </main>
+    <script src="events.js"></script>
+</body>
+</html>
