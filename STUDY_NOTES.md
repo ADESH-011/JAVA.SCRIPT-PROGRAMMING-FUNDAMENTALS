@@ -1136,3 +1136,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `storage/web-api`
 - **Focus:** Applied usage pattern notes review covering guarded localstorage & url hash state.
 
+### Promise.allSettled & event loop (DevTools console checks)
+
+- **Date:** 2026-11-26
+- **Area:** `async/promises`
+- **Focus:** Applied DevTools console checks review covering promise.allsettled & event loop.
+
