@@ -1124,3 +1124,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/xss`
 - **Focus:** Applied UI/input edge cases review covering safe textcontent & dom escaping.
 
+### ARIA state & focus sync (JSDoc param notes)
+
+- **Date:** 2026-11-26
+- **Area:** `dom/a11y`
+- **Focus:** Applied JSDoc param notes review covering aria state & focus sync.
+
