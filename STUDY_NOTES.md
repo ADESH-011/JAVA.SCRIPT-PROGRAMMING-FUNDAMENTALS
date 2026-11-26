@@ -1112,3 +1112,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/events`
 - **Focus:** Applied nullish & equality guards review covering event delegation & keyboard guards.
 
+### AbortController & res.ok checks (nullish & equality guards)
+
+- **Date:** 2026-11-26
+- **Area:** `async/fetch`
+- **Focus:** Applied nullish & equality guards review covering abortcontroller & res.ok checks.
+
