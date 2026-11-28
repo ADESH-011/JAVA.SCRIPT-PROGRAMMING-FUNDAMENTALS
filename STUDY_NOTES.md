@@ -230,3 +230,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `flatmap-find`
 - **Note:** Use `find` instead of `filter(...)[0]` and `some`/`every` for early-exit boolean checks.
 
+## CH-07-(DOM-PART 1) review: querySelector caching and attributes
+
+- **Date:** 2026-11-28
+- **Topic:** `ch-07-(dom-part 1)-notes`
+- **Note:** Reviewed `CH-07-(DOM-PART 1)` focusing on querySelector caching and attributes and clean ES6+ conventions.
+
