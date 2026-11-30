@@ -242,3 +242,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-04-loops&string-notes`
 - **Note:** Reviewed `CH-04-LOOPS&STRING` focusing on template literals and string scanning and clean ES6+ conventions.
 
+## CH-11-CLASSES-OBJECTS edge-case checklist
+
+- **Date:** 2026-11-30
+- **Topic:** `ch-11-classes-objects-checks`
+- **Note:** Recorded edge cases for `CH-11-CLASSES-OBJECTS`: null elements, empty inputs, and rejected promises.
+
