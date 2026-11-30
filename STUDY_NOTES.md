@@ -248,3 +248,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-11-classes-objects-checks`
 - **Note:** Recorded edge cases for `CH-11-CLASSES-OBJECTS`: null elements, empty inputs, and rejected promises.
 
+## CH-03-OPREATORS&ConditionalStatement DevTools debugging notes
+
+- **Date:** 2026-11-30
+- **Topic:** `ch-03-opreators&conditionalstatement-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-03-OPREATORS&ConditionalStatement`.
+
