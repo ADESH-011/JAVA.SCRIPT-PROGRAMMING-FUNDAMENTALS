@@ -1148,3 +1148,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied UI/input edge cases review covering pure-helper unit check patterns.
 
+### Block scope, TDZ & closures (usage pattern notes)
+
+- **Date:** 2026-11-30
+- **Area:** `es6/scoping`
+- **Focus:** Applied usage pattern notes review covering block scope, tdz & closures.
+
