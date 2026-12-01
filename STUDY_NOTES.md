@@ -254,3 +254,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-03-opreators&conditionalstatement-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-03-OPREATORS&ConditionalStatement`.
 
+## CH-01-INTRO-JS review: script loading order and console checks
+
+- **Date:** 2026-12-01
+- **Topic:** `ch-01-intro-js-notes`
+- **Note:** Reviewed `CH-01-INTRO-JS` focusing on script loading order and console checks and clean ES6+ conventions.
+
