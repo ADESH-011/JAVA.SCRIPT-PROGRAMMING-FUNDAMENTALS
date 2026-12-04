@@ -260,3 +260,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-01-intro-js-notes`
 - **Note:** Reviewed `CH-01-INTRO-JS` focusing on script loading order and console checks and clean ES6+ conventions.
 
+## CH-07-(DOM-PART 1) edge-case checklist
+
+- **Date:** 2026-12-04
+- **Topic:** `ch-07-(dom-part 1)-checks`
+- **Note:** Recorded edge cases for `CH-07-(DOM-PART 1)`: null elements, empty inputs, and rejected promises.
+
