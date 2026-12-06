@@ -1172,3 +1172,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/promises`
 - **Focus:** Applied nullish & equality guards review covering promise.allsettled & event loop.
 
+### ARIA state & focus sync (nullish & equality guards)
+
+- **Date:** 2026-12-06
+- **Area:** `dom/a11y`
+- **Focus:** Applied nullish & equality guards review covering aria state & focus sync.
+
