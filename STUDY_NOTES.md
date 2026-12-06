@@ -1160,3 +1160,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied DevTools console checks review covering abortcontroller & res.ok checks.
 
+### Event delegation & keyboard guards (JSDoc param notes)
+
+- **Date:** 2026-12-06
+- **Area:** `dom/events`
+- **Focus:** Applied JSDoc param notes review covering event delegation & keyboard guards.
+
