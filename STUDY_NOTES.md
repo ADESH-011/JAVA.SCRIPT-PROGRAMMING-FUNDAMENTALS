@@ -1184,3 +1184,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `qa/testing`
 - **Focus:** Applied JSDoc param notes review covering pure-helper unit check patterns.
 
+### Private fields & method binding (DevTools console checks)
+
+- **Date:** 2026-12-06
+- **Area:** `es6/classes`
+- **Focus:** Applied DevTools console checks review covering private fields & method binding.
+
