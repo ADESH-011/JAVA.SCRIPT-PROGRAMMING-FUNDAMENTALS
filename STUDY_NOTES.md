@@ -1178,3 +1178,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied nullish & equality guards review covering aria state & focus sync.
 
+### Pure-helper unit check patterns (JSDoc param notes)
+
+- **Date:** 2026-12-06
+- **Area:** `qa/testing`
+- **Focus:** Applied JSDoc param notes review covering pure-helper unit check patterns.
+
