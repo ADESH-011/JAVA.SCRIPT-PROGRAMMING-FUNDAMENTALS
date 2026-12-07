@@ -266,3 +266,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-07-(dom-part 1)-checks`
 - **Note:** Recorded edge cases for `CH-07-(DOM-PART 1)`: null elements, empty inputs, and rejected promises.
 
+## CH-13-FETCH-API DevTools debugging notes
+
+- **Date:** 2026-12-07
+- **Topic:** `ch-13-fetch-api-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-13-FETCH-API`.
+
