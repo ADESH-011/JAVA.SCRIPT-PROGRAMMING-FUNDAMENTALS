@@ -272,3 +272,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-13-fetch-api-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-13-FETCH-API`.
 
+## Encapsulating class invariants with #fields
+
+- **Date:** 2026-12-08
+- **Topic:** `private-fields`
+- **Note:** Use native `#private` class fields and methods for true runtime encapsulation in ES2022+.
+
