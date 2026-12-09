@@ -278,3 +278,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `private-fields`
 - **Note:** Use native `#private` class fields and methods for true runtime encapsulation in ES2022+.
 
+## CH-03-OPREATORS&ConditionalStatement modern JS idioms
+
+- **Date:** 2026-12-09
+- **Topic:** `ch-03-opreators&conditionalstatement-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-03-OPREATORS&ConditionalStatement` (branch clarity and coercion checks).
+
