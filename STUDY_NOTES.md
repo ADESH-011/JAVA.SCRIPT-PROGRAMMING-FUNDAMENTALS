@@ -296,3 +296,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-06-functions-notes`
 - **Note:** Reviewed `CH-06-FUNCTIONS` focusing on callbacks and default parameters and clean ES6+ conventions.
 
+## CH-12-CALLBACKS-PROMISES&ASYNC DevTools debugging notes
+
+- **Date:** 2026-12-10
+- **Topic:** `ch-12-callbacks-promises&async-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-12-CALLBACKS-PROMISES&ASYNC`.
+
