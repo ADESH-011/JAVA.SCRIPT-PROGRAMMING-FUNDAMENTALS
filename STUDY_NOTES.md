@@ -302,3 +302,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-12-callbacks-promises&async-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-12-CALLBACKS-PROMISES&ASYNC`.
 
+## CH-05-ARRAY modern JS idioms
+
+- **Date:** 2026-12-10
+- **Topic:** `ch-05-array-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-05-ARRAY` (map/filter/reduce chaining).
+
