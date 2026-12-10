@@ -284,3 +284,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-03-opreators&conditionalstatement-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-03-OPREATORS&ConditionalStatement` (branch clarity and coercion checks).
 
+## CH-01-INTRO-JS edge-case checklist
+
+- **Date:** 2026-12-10
+- **Topic:** `ch-01-intro-js-checks`
+- **Note:** Recorded edge cases for `CH-01-INTRO-JS`: null elements, empty inputs, and rejected promises.
+
