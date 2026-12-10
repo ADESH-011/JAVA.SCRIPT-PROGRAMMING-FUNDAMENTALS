@@ -290,3 +290,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-01-intro-js-checks`
 - **Note:** Recorded edge cases for `CH-01-INTRO-JS`: null elements, empty inputs, and rejected promises.
 
+## CH-06-FUNCTIONS review: callbacks and default parameters
+
+- **Date:** 2026-12-10
+- **Topic:** `ch-06-functions-notes`
+- **Note:** Reviewed `CH-06-FUNCTIONS` focusing on callbacks and default parameters and clean ES6+ conventions.
+
