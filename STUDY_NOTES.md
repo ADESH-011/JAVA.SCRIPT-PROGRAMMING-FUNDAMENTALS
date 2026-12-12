@@ -314,3 +314,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `aria-sync`
 - **Note:** Keep `aria-expanded`, `aria-selected`, and `aria-hidden` updated alongside CSS visibility classes.
 
+## CH-09-EVENTS-IN-JS DevTools debugging notes
+
+- **Date:** 2026-12-12
+- **Topic:** `ch-09-events-in-js-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-09-EVENTS-IN-JS`.
+
