@@ -320,3 +320,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-09-events-in-js-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-09-EVENTS-IN-JS`.
 
+## Fault-tolerant parallel fetches
+
+- **Date:** 2026-12-12
+- **Topic:** `promise-allsettled`
+- **Note:** Use `Promise.allSettled` when independent requests can partially fail without discarding healthy results.
+
