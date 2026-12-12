@@ -308,3 +308,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-05-array-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-05-ARRAY` (map/filter/reduce chaining).
 
+## Syncing ARIA attributes with UI state
+
+- **Date:** 2026-12-12
+- **Topic:** `aria-sync`
+- **Note:** Keep `aria-expanded`, `aria-selected`, and `aria-hidden` updated alongside CSS visibility classes.
+
