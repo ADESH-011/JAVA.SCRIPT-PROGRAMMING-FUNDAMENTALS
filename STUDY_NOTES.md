@@ -326,3 +326,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `promise-allsettled`
 - **Note:** Use `Promise.allSettled` when independent requests can partially fail without discarding healthy results.
 
+## CH-03-OPREATORS&ConditionalStatement review: branch clarity and coercion checks
+
+- **Date:** 2026-12-13
+- **Topic:** `ch-03-opreators&conditionalstatement-notes`
+- **Note:** Reviewed `CH-03-OPREATORS&ConditionalStatement` focusing on branch clarity and coercion checks and clean ES6+ conventions.
+
