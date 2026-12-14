@@ -332,3 +332,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-03-opreators&conditionalstatement-notes`
 - **Note:** Reviewed `CH-03-OPREATORS&ConditionalStatement` focusing on branch clarity and coercion checks and clean ES6+ conventions.
 
+## CH-11-CLASSES-OBJECTS modern JS idioms
+
+- **Date:** 2026-12-14
+- **Topic:** `ch-11-classes-objects-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-11-CLASSES-OBJECTS` (method binding and clean constructors).
+
