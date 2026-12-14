@@ -1196,3 +1196,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/scoping`
 - **Focus:** Applied JSDoc param notes review covering block scope, tdz & closures.
 
+### Non-mutating map/filter/reduce (DevTools console checks)
+
+- **Date:** 2026-12-14
+- **Area:** `es6/arrays`
+- **Focus:** Applied DevTools console checks review covering non-mutating map/filter/reduce.
+
