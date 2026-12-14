@@ -338,3 +338,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-11-classes-objects-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-11-CLASSES-OBJECTS` (method binding and clean constructors).
 
+## Passive scroll and touch listeners
+
+- **Date:** 2026-12-14
+- **Topic:** `passive-scroll`
+- **Note:** Mark non-preventing `scroll`/`touchstart` listeners `{ passive: true }` so scrolling never stalls on JS.
+
