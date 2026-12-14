@@ -1190,3 +1190,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/classes`
 - **Focus:** Applied DevTools console checks review covering private fields & method binding.
 
+### Block scope, TDZ & closures (JSDoc param notes)
+
+- **Date:** 2026-12-14
+- **Area:** `es6/scoping`
+- **Focus:** Applied JSDoc param notes review covering block scope, tdz & closures.
+
