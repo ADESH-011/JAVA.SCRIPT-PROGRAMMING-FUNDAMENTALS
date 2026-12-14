@@ -344,3 +344,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `passive-scroll`
 - **Note:** Mark non-preventing `scroll`/`touchstart` listeners `{ passive: true }` so scrolling never stalls on JS.
 
+## CH-06-FUNCTIONS modern JS idioms
+
+- **Date:** 2026-12-14
+- **Topic:** `ch-06-functions-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-06-FUNCTIONS` (callbacks and default parameters).
+
