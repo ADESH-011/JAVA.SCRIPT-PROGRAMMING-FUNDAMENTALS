@@ -350,3 +350,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-06-functions-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-06-FUNCTIONS` (callbacks and default parameters).
 
+## Lexical this in arrow functions
+
+- **Date:** 2026-12-14
+- **Topic:** `arrow-this`
+- **Note:** Arrow functions capture outer `this`; use regular methods when object or DOM element binding is expected.
+
