@@ -1202,3 +1202,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/arrays`
 - **Focus:** Applied DevTools console checks review covering non-mutating map/filter/reduce.
 
+### Block scope, TDZ & closures (modern syntax notes)
+
+- **Date:** 2026-12-14
+- **Area:** `es6/scoping`
+- **Focus:** Applied modern syntax notes review covering block scope, tdz & closures.
+
