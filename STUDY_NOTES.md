@@ -356,3 +356,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `arrow-this`
 - **Note:** Arrow functions capture outer `this`; use regular methods when object or DOM element binding is expected.
 
+## Safe deep reads with optional chaining
+
+- **Date:** 2026-12-15
+- **Topic:** `optional-chain`
+- **Note:** Use `obj?.user?.name ?? 'Guest'` to guard missing nested properties cleanly.
+
