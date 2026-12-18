@@ -362,3 +362,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `optional-chain`
 - **Note:** Use `obj?.user?.name ?? 'Guest'` to guard missing nested properties cleanly.
 
+## CH-12-CALLBACKS-PROMISES&ASYNC review: async/await try/catch and parallel flows
+
+- **Date:** 2026-12-18
+- **Topic:** `ch-12-callbacks-promises&async-notes`
+- **Note:** Reviewed `CH-12-CALLBACKS-PROMISES&ASYNC` focusing on async/await try/catch and parallel flows and clean ES6+ conventions.
+
