@@ -368,3 +368,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-12-callbacks-promises&async-notes`
 - **Note:** Reviewed `CH-12-CALLBACKS-PROMISES&ASYNC` focusing on async/await try/catch and parallel flows and clean ES6+ conventions.
 
+## CH-06-FUNCTIONS DevTools debugging notes
+
+- **Date:** 2026-12-18
+- **Topic:** `ch-06-functions-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-06-FUNCTIONS`.
+
