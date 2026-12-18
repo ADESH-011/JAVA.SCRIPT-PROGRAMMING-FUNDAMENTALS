@@ -374,3 +374,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-06-functions-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-06-FUNCTIONS`.
 
+## Map and Set vs plain objects
+
+- **Date:** 2026-12-18
+- **Topic:** `map-set`
+- **Note:** Prefer `Map` for frequent dynamic add/delete keys or non-string keys, and `Set` for O(1) deduplication.
+
