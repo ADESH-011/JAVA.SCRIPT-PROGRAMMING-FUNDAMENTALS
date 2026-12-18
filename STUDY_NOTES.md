@@ -1226,3 +1226,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `dom/a11y`
 - **Focus:** Applied usage pattern notes review covering aria state & focus sync.
 
+### Non-mutating map/filter/reduce (quick reference)
+
+- **Date:** 2026-12-18
+- **Area:** `es6/arrays`
+- **Focus:** Applied quick reference review covering non-mutating map/filter/reduce.
+
