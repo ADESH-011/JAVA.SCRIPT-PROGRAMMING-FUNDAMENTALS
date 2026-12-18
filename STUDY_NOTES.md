@@ -1214,3 +1214,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `async/fetch`
 - **Focus:** Applied cancellation & error path review covering abortcontroller & res.ok checks.
 
+### Query caching & DocumentFragment (JSDoc param notes)
+
+- **Date:** 2026-12-18
+- **Area:** `dom/selectors`
+- **Focus:** Applied JSDoc param notes review covering query caching & documentfragment.
+
