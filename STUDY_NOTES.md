@@ -1208,3 +1208,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Area:** `es6/scoping`
 - **Focus:** Applied modern syntax notes review covering block scope, tdz & closures.
 
+### AbortController & res.ok checks (cancellation & error path)
+
+- **Date:** 2026-12-18
+- **Area:** `async/fetch`
+- **Focus:** Applied cancellation & error path review covering abortcontroller & res.ok checks.
+
