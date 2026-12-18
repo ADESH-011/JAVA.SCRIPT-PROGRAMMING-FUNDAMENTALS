@@ -380,3 +380,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `map-set`
 - **Note:** Prefer `Map` for frequent dynamic add/delete keys or non-string keys, and `Set` for O(1) deduplication.
 
+## CH-11-CLASSES-OBJECTS review: method binding and clean constructors
+
+- **Date:** 2026-12-18
+- **Topic:** `ch-11-classes-objects-notes`
+- **Note:** Reviewed `CH-11-CLASSES-OBJECTS` focusing on method binding and clean constructors and clean ES6+ conventions.
+
