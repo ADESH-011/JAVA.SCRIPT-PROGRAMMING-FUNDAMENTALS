@@ -392,3 +392,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `fetch-ok`
 - **Note:** `fetch` only rejects on network failure—always verify `res.ok` before parsing HTTP 4xx/5xx responses.
 
+## CH-10-PROJECT-1 DevTools debugging notes
+
+- **Date:** 2026-12-19
+- **Topic:** `ch-10-project-1-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-10-PROJECT-1`.
+
