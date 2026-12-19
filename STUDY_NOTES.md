@@ -386,3 +386,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-11-classes-objects-notes`
 - **Note:** Reviewed `CH-11-CLASSES-OBJECTS` focusing on method binding and clean constructors and clean ES6+ conventions.
 
+## Checking response.ok in fetch
+
+- **Date:** 2026-12-19
+- **Topic:** `fetch-ok`
+- **Note:** `fetch` only rejects on network failure—always verify `res.ok` before parsing HTTP 4xx/5xx responses.
+
