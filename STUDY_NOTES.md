@@ -404,3 +404,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `dataset-attrs`
 - **Note:** Store element metadata in `data-*` attributes and read via `el.dataset` rather than parsing class names.
 
+## CH-01-INTRO-JS DevTools debugging notes
+
+- **Date:** 2026-12-20
+- **Topic:** `ch-01-intro-js-debugging`
+- **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-01-INTRO-JS`.
+
