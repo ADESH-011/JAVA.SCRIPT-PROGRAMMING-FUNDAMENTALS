@@ -398,3 +398,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-10-project-1-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-10-PROJECT-1`.
 
+## Semantic state with data attributes
+
+- **Date:** 2026-12-20
+- **Topic:** `dataset-attrs`
+- **Note:** Store element metadata in `data-*` attributes and read via `el.dataset` rather than parsing class names.
+
