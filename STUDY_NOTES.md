@@ -410,3 +410,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-01-intro-js-debugging`
 - **Note:** Logged quick breakpoint, network, and console checks for diagnosing issues in `CH-01-INTRO-JS`.
 
+## Guarding global keyboard listeners
+
+- **Date:** 2026-12-20
+- **Topic:** `keyboard-shortcuts`
+- **Note:** Ignore shortcut keys when focus is inside `INPUT`, `TEXTAREA`, or `SELECT` elements.
+
