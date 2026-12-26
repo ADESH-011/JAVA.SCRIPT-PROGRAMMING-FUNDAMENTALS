@@ -422,3 +422,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `debounce-input`
 - **Note:** Delay rapid `input` events ~150–250ms or cancel prior work so UI filtering stays snappy.
 
+## CH-07-(DOM-PART 1) modern JS idioms
+
+- **Date:** 2026-12-26
+- **Topic:** `ch-07-(dom-part 1)-patterns`
+- **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-07-(DOM-PART 1)` (querySelector caching and attributes).
+
