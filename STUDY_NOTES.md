@@ -428,3 +428,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-07-(dom-part 1)-patterns`
 - **Note:** Noted modern idioms and cleanup opportunities relevant to `CH-07-(DOM-PART 1)` (querySelector caching and attributes).
 
+## CH-10-PROJECT-1 edge-case checklist
+
+- **Date:** 2026-12-26
+- **Topic:** `ch-10-project-1-checks`
+- **Note:** Recorded edge cases for `CH-10-PROJECT-1`: null elements, empty inputs, and rejected promises.
+
