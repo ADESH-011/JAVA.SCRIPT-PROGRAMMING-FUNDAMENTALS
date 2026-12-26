@@ -416,3 +416,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `keyboard-shortcuts`
 - **Note:** Ignore shortcut keys when focus is inside `INPUT`, `TEXTAREA`, or `SELECT` elements.
 
+## Debouncing live search handlers
+
+- **Date:** 2026-12-26
+- **Topic:** `debounce-input`
+- **Note:** Delay rapid `input` events ~150–250ms or cancel prior work so UI filtering stays snappy.
+
