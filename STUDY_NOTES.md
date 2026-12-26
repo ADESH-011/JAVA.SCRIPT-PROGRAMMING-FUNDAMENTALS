@@ -434,3 +434,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-10-project-1-checks`
 - **Note:** Recorded edge cases for `CH-10-PROJECT-1`: null elements, empty inputs, and rejected promises.
 
+## CH-10-PROJECT-1 review: state resets and edge-case UI clicks
+
+- **Date:** 2026-12-26
+- **Topic:** `ch-10-project-1-notes`
+- **Note:** Reviewed `CH-10-PROJECT-1` focusing on state resets and edge-case UI clicks and clean ES6+ conventions.
+
