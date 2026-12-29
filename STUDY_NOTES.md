@@ -440,3 +440,9 @@ Incremental practice notes covering `CH-01-INTRO-JS` through `CH-13-FETCH-API`.
 - **Topic:** `ch-10-project-1-notes`
 - **Note:** Reviewed `CH-10-PROJECT-1` focusing on state resets and edge-case UI clicks and clean ES6+ conventions.
 
+## Block scoping and the Temporal Dead Zone
+
+- **Date:** 2026-12-29
+- **Topic:** `let-const-tdz`
+- **Note:** Default to `const`, use `let` only for reassignment, and avoid `var` to prevent function-scope leakage.
+
